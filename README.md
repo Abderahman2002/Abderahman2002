@@ -1,6 +1,6 @@
 # 👋 Bonjour, je suis Abderahman !
 
-🎓 Étudiant en fin d'études — Développement d'applications web/mobile
+🎓 Étudiant en  specialite reseaux et telcommnication — Développement d'applications web/mobile
 
 ---
 
